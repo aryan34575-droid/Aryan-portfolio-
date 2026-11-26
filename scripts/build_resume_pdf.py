@@ -58,7 +58,7 @@ story.append(Spacer(1, 2))
 
 section("Professional Summary", story)
 story.append(Paragraph(
-    "B.Sc. Mathematics graduate (2024) with project-based experience in business and financial data analysis, data quality checks, exploratory analysis, KPI reporting and Python-based analytics tools. Built an Amazon India sales analysis using a 128K-row dataset and a Streamlit Excel/CSV analytics workspace. Uses Excel, SQL, Python/Pandas and Power BI to structure data, examine trends and communicate evidence-backed findings. Also brings project-based AI output evaluation experience with a strong focus on accuracy and guideline adherence.",
+    "B.Sc. Mathematics graduate (2024) with project-based experience in business and financial data analysis, data-quality checks, exploratory analysis, KPI reporting and Python-based analytics tools. Built an Amazon India sales analysis using a 128K-row dataset and a Streamlit Excel/CSV analytics workspace with automated core tests. Applies Excel, SQL, Python/Pandas and Power BI-related reporting skills to structure data, examine trends and communicate evidence-backed findings. Also contributes to project-based AI output evaluation, focusing on accuracy and guideline adherence.",
     styles["BodyCustom"]))
 
 section("Technical Skills", story)
@@ -78,8 +78,9 @@ project("Amazon India Sales Analytics", "Python / Pandas / SQL / DuckDB workflow
     f"GitHub: {link('https://github.com/aryan34575-droid/amazon-india-sales-analytics')}"
 ], story)
 project("Aryan Data Analyst Pro", "Python / Pandas / Streamlit / Plotly", [
-    "Built an Excel/CSV analytics workspace with multi-sheet upload, data profiling, conservative cleaning, KPI summaries, trend and segment analysis, anomaly review, interactive charts and exportable reports.",
-    "Separated reusable analytics functions from the Streamlit interface and added automated tests plus a GitHub Actions test workflow.",
+    "Built a Streamlit Excel/CSV analytics workspace with multi-sheet upload, data profiling, conservative cleaning, KPI summaries, trend and segment analysis, anomaly review, interactive charts and exportable reports.",
+    "Separated reusable analytics functions from the interface; eight core unit tests using synthetic fixtures pass in GitHub Actions. This is unit-test evidence, not full end-to-end or production validation.",
+    "Added DAX and Power Query helper exports for Power BI workflows; the application does not generate a .pbix file.",
     f"GitHub: {link('https://github.com/aryan34575-droid/Aryan-Data-Analyst')}"
 ], story)
 project("Tata Motors FY2023-FY2025 Business & Financial Analysis", "Excel / Financial KPI Analysis", [
