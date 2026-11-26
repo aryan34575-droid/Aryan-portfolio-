@@ -1,6 +1,13 @@
 # Aryan Mishra — Professional Data Analyst Portfolio
 
-A responsive Next.js portfolio inspired by the supplied green-and-ivory reference. Includes project case-study modals, searchable/filterable projects, skills, education, original certificate previews and PDF links, resume preview/download, contact links, mobile navigation and light/dark theme.
+A responsive Next.js portfolio with project case studies, searchable/filterable work samples, skills, education, certificate previews, resume preview/download, contact links, mobile navigation and light/dark theme.
+
+## Featured analytics work
+
+- [Amazon India Sales Analytics](https://github.com/aryan34575-droid/amazon-india-sales-analytics) — 128K-row supplied marketplace export analysis with data-quality checks, category/month/state/status analysis, SQL companion queries, privacy-safe aggregate dashboard and executive brief.
+- [Aryan Data Analyst Pro](https://github.com/aryan34575-droid/Aryan-Data-Analyst) — Python/Streamlit Excel and CSV analytics workspace with data profiling, cleaning, KPI summaries, anomaly review, reports and automated tests.
+- [Tata Motors FY23–FY25 analysis](https://github.com/aryan34575-droid/tata-motors-fy23-fy25-data-analysis) — independent financial and business performance case study using public disclosures.
+- [Tata iQ GenAI-Powered Data Analytics simulation](https://www.theforage.com/simulations/tata-iq/gen-ai-powered-data-analytics-2c4m) — completed Forage learning simulation; not employment.
 
 ## Run locally
 
@@ -21,14 +28,8 @@ The project is configured for static export (`out/`) and can be deployed on Verc
 
 ## Personal assets
 
-- `public/aryan-avatar.jpg` — profile image supplied by Aryan.
-- `public/Aryan-resume.pdf` — resume download and preview.
-- `public/certificates/` — original uploaded certificates and page previews.
+- `public/aryan-avatar.jpg` — profile image.
+- `public/Aryan-resume.pdf` — currently committed resume PDF; refresh this file when replacing the downloadable resume.
+- `public/certificates/` — certificate documents and page previews.
 
-## Project links
-
-- Aryan Data Analyst: https://github.com/aryan34575-droid/Aryan-Data-Analyst
-- Tata Motors FY23–FY25 analysis: https://github.com/aryan34575-droid/tata-motors-fy23-fy25-data-analysis
-- Tata iQ Forage simulation: https://www.theforage.com/simulations/tata-iq/gen-ai-powered-data-analytics-2c4m
-
-The Tata Motors analysis is independent work and is not affiliated with or endorsed by Tata Motors. The Tata iQ item is a completed job simulation, not employment.
+The Tata Motors analysis is independent work and is not affiliated with or endorsed by Tata Motors. The Tata iQ item is a completed job simulation, not employment. The Amazon sales export uses recorded Amount, not profit; see the repository's limitations and methodology notes.
