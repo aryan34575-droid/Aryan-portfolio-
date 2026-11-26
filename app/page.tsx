@@ -11,6 +11,26 @@ import {
 
 const projects = [
   {
+    id: "amazon",
+    type: "Data Analytics",
+    year: "2026",
+    title: "Amazon India Sales Analytics",
+    subtitle: "128K-row sales and operations analysis",
+    desc: "An independent analysis of a supplied marketplace sales export, focused on data quality, recorded sales mix, order status and geography.",
+    question: "What patterns in category mix, cancellations, fulfilment and geography should a business investigate next?",
+    method: [
+      "Clean 128,976 source rows and remove 959 exact duplicate rows",
+      "Parse mixed date formats and document missing-value treatment",
+      "Analyze 128,017 cleaned rows across categories, months, states and order status",
+      "Publish privacy-safe aggregates, SQL queries and an executive brief"
+    ],
+    deliverable: "A reproducible analysis notebook, standalone SQL, corrected dashboard and executive brief. The dataset contains recorded Amount, not cost or profit; the project documents that limitation.",
+    tools: ["Python", "Pandas", "SQL", "Data Quality", "Dashboard"],
+    url: "https://github.com/aryan34575-droid/amazon-india-sales-analytics",
+    icon: "chart"
+  },
+
+  {
     id: "arya",
     type: "Data Analytics",
     year: "2026",
@@ -110,8 +130,8 @@ const skillGroups = [
   },
   {
     name: "Data & Querying",
-    desc: "Working with structured data",
-    items: ["SQL", "Data Cleaning", "Exploratory Analysis"]
+    desc: "Structured data, querying & quality",
+    items: ["SQL", "Data Cleaning & Validation", "Exploratory Analysis"]
   },
   {
     name: "Programming & Spreadsheets",
@@ -229,9 +249,9 @@ export default function Home() {
               </h2>
 
               <p className="hero-intro">
-                A Mathematics graduate with a passion for turning data into
-                meaningful insights. I work across data preparation,
-                exploratory analysis, dashboards and clear business reporting.
+                A Mathematics graduate building practical analytics projects with
+                Excel, SQL, Python and Power BI. I focus on data quality, KPI
+                analysis, business trends and clear, evidence-backed reporting.
               </p>
 
               <div className="hero-ctas">
@@ -277,7 +297,7 @@ export default function Home() {
               <div className="floating-card highlight-card">
                 <b>Key Highlights</b>
                 <div className="highlight-grid">
-                  <span><strong>3+</strong>Projects</span>
+                  <span><strong>4+</strong>Projects</span>
                   <span><strong>4+</strong>Tools</span>
                   <span><strong>1</strong>Industry Simulation</span>
                   <span><strong>B.Sc.</strong>Mathematics · 2024</span>
@@ -304,7 +324,7 @@ export default function Home() {
                 <h2>Featured <em>projects.</em></h2>
                 <p>Explore the work, tools, process and project documentation.</p>
               </div>
-              <span className="section-count">03 PROJECTS <ArrowUpRight size={14} /></span>
+              <span className="section-count">04 PROJECTS <ArrowUpRight size={14} /></span>
             </div>
 
             <div className="project-controls">
@@ -455,13 +475,14 @@ export default function Home() {
               <span className="eyebrow">03 / ABOUT ME</span>
               <h2>Grounded in maths.<br /><em>Driven by questions.</em></h2>
               <p>
-                I’m Aryan Mishra, a data analytics enthusiast with a background
-                in Mathematics. I enjoy working with datasets, finding patterns,
-                building dashboards and turning analysis into clear business recommendations.
+                I’m Aryan Mishra, a Mathematics graduate focused on practical
+                data analysis and business intelligence. My projects cover data
+                preparation, SQL/Python analysis, KPI reporting, dashboards and
+                explaining findings with clear definitions and limitations.
               </p>
 
               <div className="about-facts">
-                <span><MapPin /> Prayagraj, Uttar Pradesh, India</span>
+                <span><MapPin /> India | Open to remote opportunities</span>
                 <span><Mail /> aryan34575@gmail.com</span>
                 <span><Phone /> +91 9648261916</span>
                 <a href="https://www.linkedin.com/in/aryan-mishra-817101413" target="_blank" rel="noreferrer">
@@ -477,7 +498,7 @@ export default function Home() {
               <span className="eyebrow">ACADEMIC FOUNDATION</span>
               <div className="edu-icon"><GraduationCap /></div>
               <h3>B.Sc. in Mathematics</h3>
-              <p>Nandini Educational Institute, Gonda, Uttar Pradesh, India</p>
+              <p>Dr. Ram Manohar Lohia Avadh University</p>
               <div className="edu-meta">
                 <span>Graduated 2024</span><strong>76.71%</strong>
               </div>
