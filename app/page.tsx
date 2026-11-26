@@ -34,18 +34,18 @@ const projects = [
     id: "arya",
     type: "Data Analytics",
     year: "2026",
-    title: "Aryan Data Analyst",
-    subtitle: "Data analysis workflow & reporting",
-    desc: "A practical analytics project focused on structuring the workflow from data inspection and preparation through exploratory analysis and reporting.",
-    question: "How can a repeatable workflow make spreadsheet-based analysis clearer and less manual?",
+    title: "Aryan Data Analyst Pro",
+    subtitle: "Streamlit-based Excel / CSV analytics workspace",
+    desc: "A practical Python application for multi-sheet spreadsheet analysis, data profiling, KPI reporting, trend and segment exploration, anomaly review and exportable business reports.",
+    question: "How can analysts move from raw spreadsheet data to a repeatable, reviewable analysis and reporting workflow?",
     method: [
-      "Inspect Excel and CSV datasets",
-      "Prepare and clean data for analysis",
-      "Explore patterns, KPIs and anomalies",
-      "Communicate findings through visual outputs"
+      "Load Excel workbooks or CSV files and select worksheets",
+      "Profile missing values, duplicates, column types and business fields",
+      "Prepare the data and calculate KPIs, trends, segments and anomaly flags",
+      "Create interactive charts and export reports plus Power BI helper assets"
     ],
-    deliverable: "A project repository describing an analytics workflow and its intended capabilities. Review the source code and documentation for implementation details.",
-    tools: ["Python", "Pandas", "Excel / CSV", "Data Visualization"],
+    deliverable: "A Streamlit application with reusable analytics functions and eight automated unit tests for core logic using synthetic test data. The test suite is not end-to-end production validation. The app exports DAX and Power Query helper assets; it does not generate a .pbix file.",
+    tools: ["Python", "Pandas", "Streamlit", "Plotly", "Pytest"],
     url: "https://github.com/aryan34575-droid/Aryan-Data-Analyst",
     icon: "chart"
   },
@@ -245,13 +245,13 @@ export default function Home() {
               <h1>Hi, I’m <em>Aryan Mishra</em></h1>
 
               <h2 className="hero-roles">
-                Data Analyst <i /> Business Analyst <i /> Data Enthusiast
+                Data Analyst <i /> Business Intelligence <i /> Reporting & Automation
               </h2>
 
               <p className="hero-intro">
                 A Mathematics graduate building practical analytics projects with
-                Excel, SQL, Python and Power BI. I focus on data quality, KPI
-                analysis, business trends and clear, evidence-backed reporting.
+                Excel, SQL, Python and Power BI. I focus on data preparation,
+                KPI analysis, business trends and clear, evidence-backed reporting.
               </p>
 
               <div className="hero-ctas">
