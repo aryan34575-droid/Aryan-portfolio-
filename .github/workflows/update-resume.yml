@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: resume-pdf
+  cancel-in-progress: false
+
 jobs:
   build-resume:
     runs-on: ubuntu-latest
@@ -33,5 +37,7 @@ jobs:
             echo "Resume PDF is already up to date."
           else
             git commit -m "docs: refresh downloadable data analyst resume"
-            git push
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
           fi
