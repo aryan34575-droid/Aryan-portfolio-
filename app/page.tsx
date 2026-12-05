@@ -16,35 +16,34 @@ const projects = [
     year: "2026",
     title: "Amazon India Sales Analytics",
     subtitle: "128K-row sales and operations analysis",
-    desc: "An independent analysis of a supplied marketplace sales export, focused on data quality, recorded sales mix, order status and geography.",
+    desc: "A source-backed analysis of an Amazon India sales export, covering data quality, recorded sales mix, order status, fulfilment and geography.",
     question: "What patterns in category mix, cancellations, fulfilment and geography should a business investigate next?",
     method: [
       "Clean 128,976 source rows and remove 959 exact duplicate rows",
       "Parse mixed date formats and document missing-value treatment",
       "Analyze 128,017 cleaned rows across categories, months, states and order status",
-      "Publish privacy-safe aggregates, SQL queries and an executive brief"
+      "Cross-check Pandas aggregations and publish privacy-safe outputs"
     ],
-    deliverable: "A reproducible analysis notebook, standalone SQL, corrected dashboard and executive brief. The dataset contains recorded Amount, not cost or profit; the project documents that limitation.",
-    tools: ["Python", "Pandas", "SQL", "Data Quality", "Dashboard"],
+    deliverable: "A reproducible notebook, standalone SQL, corrected dashboard, executive brief and validation summary. The source records Amount, not cost or profit, so profit is not calculated.",
+    tools: ["Python", "Pandas", "SQL", "DuckDB", "Data Quality"],
     url: "https://github.com/aryan34575-droid/amazon-india-sales-analytics",
     icon: "chart"
   },
-
   {
     id: "arya",
     type: "Data Analytics",
     year: "2026",
     title: "Aryan Data Analyst Pro",
-    subtitle: "Streamlit-based Excel / CSV analytics workspace",
-    desc: "A practical Python application for multi-sheet spreadsheet analysis, data profiling, KPI reporting, trend and segment exploration, anomaly review and exportable business reports.",
-    question: "How can analysts move from raw spreadsheet data to a repeatable, reviewable analysis and reporting workflow?",
+    subtitle: "Excel / CSV analytics workspace",
+    desc: "A calculation-first Streamlit workspace for spreadsheet analysis, data profiling, KPI reporting, trend and segment exploration, anomaly review and exportable business reports.",
+    question: "How can analysts turn raw spreadsheets into a repeatable, reviewable analysis workflow?",
     method: [
       "Load Excel workbooks or CSV files and select worksheets",
       "Profile missing values, duplicates, column types and business fields",
-      "Prepare the data and calculate KPIs, trends, segments and anomaly flags",
+      "Calculate KPIs, trends, segments and anomaly flags using reusable functions",
       "Create interactive charts and export reports plus Power BI helper assets"
     ],
-    deliverable: "A Streamlit application with reusable analytics functions and eight automated unit tests for core logic using synthetic test data. The test suite is not end-to-end production validation. The app exports DAX and Power Query helper assets; it does not generate a .pbix file.",
+    deliverable: "A Streamlit application with reusable analytics functions and automated unit tests. It exports DAX and Power Query helper assets; it does not generate a .pbix file.",
     tools: ["Python", "Pandas", "Streamlit", "Plotly", "Pytest"],
     url: "https://github.com/aryan34575-droid/Aryan-Data-Analyst",
     icon: "chart"
@@ -55,56 +54,56 @@ const projects = [
     year: "2025",
     title: "Tata Motors · FY23–FY25",
     subtitle: "Three-year financial performance review",
-    desc: "An independent analysis of publicly disclosed financial information, structured around year-on-year movement, business performance and key financial indicators.",
-    question: "What changed across FY23–FY25, and how can the movement in key indicators be communicated clearly?",
+    desc: "An independent case study using publicly disclosed financial information to structure company performance into KPIs, year-on-year analysis and business insights.",
+    question: "What changed across FY23–FY25, and which business areas contributed to the movement?",
     method: [
-      "Organise publicly disclosed financial information",
-      "Compare three financial years",
-      "Review key indicators and year-on-year movement",
-      "Document observations with source context"
+      "Collect and structure publicly disclosed financial information",
+      "Compare consolidated performance across three financial years",
+      "Review passenger vehicle, commercial vehicle and JLR indicators",
+      "Document calculations and insights with source context"
     ],
-    deliverable: "An independent financial-analysis case study with supporting project files. This work is not affiliated with or endorsed by Tata Motors.",
-    tools: ["Excel", "Financial Analysis", "KPI Review", "YoY Trends"],
+    deliverable: "An Excel workbook with executive dashboard, consolidated financials, business-segment analysis, YoY review, charts and source register. Independent work, not endorsed by Tata Motors.",
+    tools: ["Excel", "Financial Analysis", "KPI Analysis", "YoY Analysis"],
     url: "https://github.com/aryan34575-droid/tata-motors-fy23-fy25-data-analysis",
     icon: "finance"
   },
   {
-    id: "mime-orchard",
-    type: "AI Evaluation",
-    year: "Completed",
-    title: "Mime Orchard",
-    subtitle: "AI-generated response evaluation",
-    desc: "Project-based AI evaluation work focused on reviewing generated responses for accuracy, relevance, consistency, instruction adherence and overall quality.",
-    question: "Does an AI-generated response meet the task requirements and maintain factual and contextual quality?",
+    id: "resolveai",
+    type: "AI Automation",
+    year: "2026",
+    title: "ResolveAI · Support Automation",
+    subtitle: "Evidence-based GitHub issue triage",
+    desc: "An independent Python automation project that analyzes GitHub Issues and creates structured recommendations for category, priority, sentiment, similar issues and team routing.",
+    question: "How can a support team organize incoming issues consistently while keeping a human in control?",
     method: [
-      "Review AI-generated content against task instructions",
-      "Check accuracy, relevance and consistency",
-      "Identify errors and instruction-following gaps",
-      "Provide structured quality feedback"
+      "Read issue metadata from GitHub and validate available fields",
+      "Classify issue category, priority and sentiment using local deterministic logic",
+      "Find similar issues and recommend a responsible team",
+      "Generate a draft response and sanitized report for human review"
     ],
-    deliverable: "Completed project-based evaluation work. No unsupported performance metrics or client outcomes are claimed.",
-    tools: ["AI Evaluation", "Quality Review", "Instruction Following", "Critical Thinking"],
-    url: "https://outlier.ai/",
-    icon: "evaluation"
+    deliverable: "A Python workflow, GitHub Actions automation and static dashboard using synthetic test data. It does not send replies or modify/close issues, and no real-company deployment or business impact is claimed.",
+    tools: ["Python", "GitHub API", "GitHub Actions", "Automation", "JSON"],
+    url: "https://github.com/aryan34575-droid/resolveai-support-automation",
+    icon: "ai"
   },
   {
-    id: "mech-circuit",
-    type: "AI Evaluation",
-    year: "Completed",
-    title: "Mech Circuit",
-    subtitle: "Technical and reasoning-based AI evaluation",
-    desc: "Project-based evaluation work reviewing AI responses to technical and reasoning-oriented tasks, with attention to logical accuracy, completeness and consistency.",
-    question: "Is the reasoning technically sound, complete and internally consistent?",
+    id: "automation-studio",
+    type: "AI Automation",
+    year: "2026",
+    title: "Instagram Automation Studio",
+    subtitle: "React dashboard + Express API",
+    desc: "A publishing workflow prototype for Instagram Business and Creator accounts, with OAuth connection, media selection, caption editing and API-based publishing.",
+    question: "How can a creator manage account connection and media publishing through one focused dashboard?",
     method: [
-      "Assess responses against the task's technical requirements",
-      "Review logical accuracy and completeness",
-      "Check consistency across the explanation",
-      "Record evaluation feedback on identified issues"
+      "Build a React and Vite dashboard for publishing workflows",
+      "Create an Express backend for OAuth and API requests",
+      "Keep access tokens on the server rather than in frontend code",
+      "Prepare Reel and feed-photo publishing flows with caption and hashtag editing"
     ],
-    deliverable: "Completed project-based evaluation work. The portfolio describes the evaluation scope without implying employment outcomes or unverified metrics.",
-    tools: ["AI Evaluation", "Logical Reasoning", "Technical Review", "Quality Feedback"],
-    url: "https://outlier.ai/",
-    icon: "evaluation"
+    deliverable: "A code repository with Vercel deployment configuration. Actual publishing requires the owner's Meta Developer app, eligible Instagram account, OAuth authorization and private environment variables; live publishing is not claimed.",
+    tools: ["React", "Vite", "Express", "Instagram API", "OAuth"],
+    url: "https://github.com/aryan34575-droid/my-automation-studio",
+    icon: "ai"
   }
 ];
 
@@ -171,8 +170,7 @@ export default function Home() {
     "All",
     "Data Analytics",
     "Financial Analysis",
-    "Industry Simulation",
-    "AI Evaluation"
+    "AI Automation"
   ];
 
   const visible = useMemo(
