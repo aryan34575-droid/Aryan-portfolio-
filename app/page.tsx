@@ -68,7 +68,6 @@ const projects = [
     url: "https://github.com/aryan34575-droid/tata-motors-fy23-fy25-data-analysis",
     icon: "finance"
   },
-,
   {
     id: "mime-orchard",
     type: "AI Evaluation",
