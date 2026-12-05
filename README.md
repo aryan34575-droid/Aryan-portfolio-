@@ -2,13 +2,15 @@
 
 A responsive Next.js portfolio with project case studies, searchable/filterable work samples, skills, education, certificate previews, resume preview/download, contact links, mobile navigation and light/dark theme.
 
-## Featured analytics work
+## Featured projects
 
-- [Amazon India Sales Analytics](https://github.com/aryan34575-droid/amazon-india-sales-analytics) — 128K-row supplied marketplace export analysis with data-quality checks, category/month/state/status analysis, SQL companion queries, privacy-safe aggregate dashboard and executive brief.
-- [Aryan Data Analyst Pro](https://github.com/aryan34575-droid/Aryan-Data-Analyst) — Python/Streamlit Excel and CSV analytics workspace with profiling, conservative cleaning, KPI summaries, trend/segment analysis, anomaly review and report exports. [Latest core test run: 8 passed](https://github.com/aryan34575-droid/Aryan-Data-Analyst/actions/runs/45853418469). These are unit tests on synthetic fixtures, not end-to-end production tests. The app exports DAX and Power Query helper assets; it does not create a .pbix file.
-- [Tata Motors FY23–FY25 analysis](https://github.com/aryan34575-droid/tata-motors-fy23-fy25-data-analysis) — independent financial and business performance case study using public disclosures.
-- [Tata iQ GenAI-Powered Data Analytics simulation](https://www.theforage.com/simulations/tata-iq/gen-ai-powered-data-analytics-2c4m) — completed Forage learning simulation; not employment.
+- [Amazon India Sales Analytics](https://github.com/aryan34575-droid/amazon-india-sales-analytics) — 128K-row supplied marketplace export analysis with data-quality checks, Pandas EDA, SQL/DuckDB reconciliation code, privacy-safe dashboard outputs and an executive brief. The recorded Amount field is not profit.
+- [Aryan Data Analyst Pro](https://github.com/aryan34575-droid/Aryan-Data-Analyst) — Python/Streamlit Excel and CSV analytics workspace with profiling, KPI summaries, trend/segment analysis, anomaly review and report exports. It exports DAX and Power Query helper assets; it does not create a .pbix file.
+- [Tata Motors FY23–FY25 analysis](https://github.com/aryan34575-droid/tata-motors-fy23-fy25-data-analysis) — independent financial and business performance case study using public disclosures, with an Excel workbook, segment analysis, YoY review and source register.
+- [ResolveAI Support Automation](https://github.com/aryan34575-droid/resolveai-support-automation) — Python/GitHub Actions workflow for evidence-based issue triage, priority and sentiment classification, routing recommendations and human-reviewed response drafts. Synthetic data is used for testing; no real-company deployment is claimed.
+- [Instagram Automation Studio](https://github.com/aryan34575-droid/my-automation-studio) — React/Vite dashboard and Express API for Instagram OAuth and media-publishing workflows. Actual publishing requires Meta app setup, eligible account authorization and private environment variables; live publishing is not claimed.
 
+The portfolio presents these five repositories as selected work, not as a ranking by GitHub stars or independent code audit.
 ## Run locally
 
 ```bash
