@@ -68,24 +68,44 @@ const projects = [
     url: "https://github.com/aryan34575-droid/tata-motors-fy23-fy25-data-analysis",
     icon: "finance"
   },
+,
   {
-    id: "forage",
-    type: "Industry Simulation",
-    year: "2026",
-    title: "Tata iQ · GenAI Data Analytics",
-    subtitle: "Forage · completed job simulation",
-    desc: "A completed industry job simulation covering exploratory data analysis, delinquency risk profiling, AI-supported prediction and business storytelling for collections strategy.",
-    question: "How can exploratory data analysis and AI-assisted work help stakeholders understand potential delinquency risk?",
+    id: "mime-orchard",
+    type: "AI Evaluation",
+    year: "Completed",
+    title: "Mime Orchard",
+    subtitle: "AI-generated response evaluation",
+    desc: "Project-based AI evaluation work focused on reviewing generated responses for accuracy, relevance, consistency, instruction adherence and overall quality.",
+    question: "Does an AI-generated response meet the task requirements and maintain factual and contextual quality?",
     method: [
-      "Explore the dataset and risk profile",
-      "Work through AI-supported delinquency prediction tasks",
-      "Prepare business reporting and data storytelling",
-      "Develop an AI-driven collections strategy proposal"
+      "Review AI-generated content against task instructions",
+      "Check accuracy, relevance and consistency",
+      "Identify errors and instruction-following gaps",
+      "Provide structured quality feedback"
     ],
-    deliverable: "Completed the Tata iQ GenAI-Powered Data Analytics job simulation on Forage on 2 November 2026. This is a learning simulation—not employment or a paid internship.",
-    tools: ["EDA", "GenAI", "Risk Analysis", "Business Insights"],
-    url: "https://www.theforage.com/simulations/tata-iq/gen-ai-powered-data-analytics-2c4m",
-    icon: "ai"
+    deliverable: "Completed project-based evaluation work. No unsupported performance metrics or client outcomes are claimed.",
+    tools: ["AI Evaluation", "Quality Review", "Instruction Following", "Critical Thinking"],
+    url: "https://outlier.ai/",
+    icon: "evaluation"
+  },
+  {
+    id: "mech-circuit",
+    type: "AI Evaluation",
+    year: "Completed",
+    title: "Mech Circuit",
+    subtitle: "Technical and reasoning-based AI evaluation",
+    desc: "Project-based evaluation work reviewing AI responses to technical and reasoning-oriented tasks, with attention to logical accuracy, completeness and consistency.",
+    question: "Is the reasoning technically sound, complete and internally consistent?",
+    method: [
+      "Assess responses against the task's technical requirements",
+      "Review logical accuracy and completeness",
+      "Check consistency across the explanation",
+      "Record evaluation feedback on identified issues"
+    ],
+    deliverable: "Completed project-based evaluation work. The portfolio describes the evaluation scope without implying employment outcomes or unverified metrics.",
+    tools: ["AI Evaluation", "Logical Reasoning", "Technical Review", "Quality Feedback"],
+    url: "https://outlier.ai/",
+    icon: "evaluation"
   }
 ];
 
@@ -152,7 +172,8 @@ export default function Home() {
     "All",
     "Data Analytics",
     "Financial Analysis",
-    "Industry Simulation"
+    "Industry Simulation",
+    "AI Evaluation"
   ];
 
   const visible = useMemo(
@@ -297,7 +318,7 @@ export default function Home() {
               <div className="floating-card highlight-card">
                 <b>Key Highlights</b>
                 <div className="highlight-grid">
-                  <span><strong>4+</strong>Projects</span>
+                  <span><strong>5</strong>Projects</span>
                   <span><strong>4+</strong>Tools</span>
                   <span><strong>1</strong>Industry Simulation</span>
                   <span><strong>B.Sc.</strong>Mathematics · 2024</span>
@@ -324,7 +345,7 @@ export default function Home() {
                 <h2>Featured <em>projects.</em></h2>
                 <p>Explore the work, tools, process and project documentation.</p>
               </div>
-              <span className="section-count">04 PROJECTS <ArrowUpRight size={14} /></span>
+              <span className="section-count">05 PROJECTS <ArrowUpRight size={14} /></span>
             </div>
 
             <div className="project-controls">
@@ -395,11 +416,17 @@ export default function Home() {
                         </div>
                         <span className="finance-caption">YEAR-ON-YEAR REVIEW</span>
                       </div>
+                    ) : p.icon === "evaluation" ? (
+                      <div className="ai-visual">
+                        <div className="ai-orbit">AI <b>QA</b></div>
+                        <strong>RESPONSE EVALUATION</strong>
+                        <span>ACCURACY / REASONING / QUALITY</span>
+                      </div>
                     ) : (
                       <div className="ai-visual">
-                        <div className="ai-orbit">TATA <b>iQ</b></div>
-                        <strong>GENAI + ANALYTICS</strong>
-                        <span>RISK PROFILING / BUSINESS REPORT</span>
+                        <div className="ai-orbit">DATA <b>IQ</b></div>
+                        <strong>ANALYTICS WORKFLOW</strong>
+                        <span>INSIGHT / REPORTING / DECISIONS</span>
                       </div>
                     )}
                   </div>
